@@ -1,0 +1,5 @@
+/build*/
+/.qtcreator/
+*.user
+*.docx
+.DS_Store
